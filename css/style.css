@@ -1,0 +1,100 @@
+/* Основные отступы и фон */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Карточки */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+/* Заголовок страницы */
+h1 {
+    color: #212529;
+    font-weight: 600;
+}
+
+/* Разделители между секциями */
+hr {
+    opacity: 0.15;
+}
+
+/* Кнопки */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 10px 16px;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+/* Поля ввода */
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+/* Textarea вывода ответа */
+#responseOutput {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    resize: none;
+    background-color: #f9f9f9;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 16px;
+    color: #212529;
+    min-height: 350px;
+}
+
+#responseOutput:focus {
+    outline: none;
+    border-color: #6c757d;
+    box-shadow: none;
+}
+
+/* Адаптивность */
+@media (max-width: 767px) {
+    .col-md-7 {
+        margin-top: 20px;
+    }
+
+    #responseOutput {
+        min-height: 250px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREEN-API Test</title>
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Ваш CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <div class="container py-4">
+        <h1 class="mb-4 text-center">GREEN-API Test</h1>
+
+        <div class="row">
+            <!-- Левая колонка: поля и кнопки -->
+            <div class="col-md-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+
+                        <!-- Параметры подключения -->
+                        <h5 class="card-title mb-3">Параметры подключения</h5>
+
+                        <div class="mb-3">
+                            <label for="idInstance" class="form-label">ID Instance</label>
+                            <input type="text" class="form-control" id="idInstance" placeholder="Введите ID Instance">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="apiTokenInstance" class="form-label">API Token Instance</label>
+                            <input type="text" class="form-control" id="apiTokenInstance" placeholder="Введите API Token">
+                        </div>
+
+                        <hr>
+
+                        <!-- Методы аккаунта -->
+                        <h6 class="mb-2">Методы аккаунта</h6>
+
+                        <button class="btn btn-primary w-100 mb-2" id="btnGetSettings">getSettings</button>
+                        <button class="btn btn-primary w-100 mb-3" id="btnGetStateInstance">getStateInstance</button>
+
+                        <hr>
+
+                        <!-- Отправка сообщения -->
+                        <h6 class="mb-2">Отправка сообщения</h6>
+
+                        <div class="mb-2">
+                            <label for="phoneSendMessage" class="form-label">Номер телефона</label>
+                            <input type="text" class="form-control" id="phoneSendMessage" placeholder="79123456789">
+                        </div>
+
+                        <div class="mb-2">
+                            <label for="messageText" class="form-label">Сообщение</label>
+                            <input type="text" class="form-control" id="messageText" placeholder="Введите сообщение">
+                        </div>
+
+                        <button class="btn btn-success w-100 mb-3" id="btnSendMessage">sendMessage</button>
+
+                        <hr>
+
+                        <!-- Отправка файла -->
+                        <h6 class="mb-2">Отправка файла по URL</h6>
+
+                        <div class="mb-2">
+                            <label for="phoneSendFile" class="form-label">Номер телефона</label>
+                            <input type="text" class="form-control" id="phoneSendFile" placeholder="79123456789">
+                        </div>
+
+                        <div class="mb-2">
+                            <label for="urlFile" class="form-label">URL файла</label>
+                            <input type="text" class="form-control" id="urlFile" placeholder="https://example.com/file.pdf">
+                        </div>
+
+                        <button class="btn btn-warning w-100" id="btnSendFileByUrl">sendFileByUrl</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Правая колонка: вывод ответа -->
+            <div class="col-md-7">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title mb-3">Ответ сервера</h5>
+                        <textarea class="form-control flex-grow-1" id="responseOutput" readonly placeholder="Здесь будет отображаться ответ от API..."></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Ваш JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
